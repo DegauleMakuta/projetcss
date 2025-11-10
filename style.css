@@ -1,0 +1,18 @@
+body {background: url(d.jpg
+    ) center
+ ;min-height: 100vh;}
+ .flexbox ul{ padding: 0;
+    display: flex;}
+ 
+ 
+ .flexbox li { list-style: none;
+height: 160px;
+width: 160px;
+margin: 10px;
+background: turquoise;}
+nav { margin: 0 auto;
+    height: 500px;
+    width: 80%;
+    background: #c72a2a99;
+border-radius: 30px;
+box-shadow: 0px 0px 20px 8px #41b9c5;
